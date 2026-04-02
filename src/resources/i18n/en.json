@@ -1,0 +1,48 @@
+{
+  "app_name": "WKU Login",
+  "campus_login": "Campus Login",
+  "proxy_tunnel": "Proxy Tunnel",
+  "browser_proxy": "Browser Proxy",
+  "auto_login": "Auto Connect",
+  "status": {
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "wifi_off": "Wi-Fi OFF",
+    "no_network": "No network",
+    "off_campus": "Off campus",
+    "on_campus": "On campus",
+    "authenticated": "Authenticated",
+    "portal_required": "Portal login required",
+    "tunnel_up": "Tunnel connected",
+    "tunnel_down": "Tunnel off",
+    "browser_on": "Browser proxy active",
+    "browser_off": "Browser proxy inactive",
+    "not_in_range": "Network not in range"
+  },
+  "action": {
+    "login": "Login",
+    "logout": "Logout",
+    "start": "Start",
+    "stop": "Stop",
+    "enable": "Enable",
+    "disable": "Disable"
+  },
+  "settings": {
+    "title": "Settings",
+    "role": "User Type",
+    "student": "Student",
+    "faculty": "Faculty/Staff",
+    "username": "Username",
+    "password": "Password",
+    "save": "Save",
+    "cancel": "Cancel",
+    "language": "Language",
+    "saved": "Settings saved",
+    "credentials_required": "Please enter username and password"
+  },
+  "menu": {
+    "preferences": "Preferences...",
+    "quit": "Quit",
+    "language": "Language"
+  }
+}

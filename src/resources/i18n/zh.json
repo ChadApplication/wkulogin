@@ -1,0 +1,48 @@
+{
+  "app_name": "WKU \u767b\u5f55",
+  "campus_login": "\u6821\u56ed\u767b\u5f55",
+  "proxy_tunnel": "\u4ee3\u7406\u96a7\u9053",
+  "browser_proxy": "\u6d4f\u89c8\u5668\u4ee3\u7406",
+  "auto_login": "\u81ea\u52a8\u8fde\u63a5",
+  "status": {
+    "connected": "\u5df2\u8fde\u63a5",
+    "disconnected": "\u672a\u8fde\u63a5",
+    "wifi_off": "Wi-Fi \u5df2\u5173\u95ed",
+    "no_network": "\u65e0\u7f51\u7edc",
+    "off_campus": "\u6821\u56ed\u5916",
+    "on_campus": "\u6821\u56ed\u5185",
+    "authenticated": "\u5df2\u8ba4\u8bc1",
+    "portal_required": "\u9700\u8981\u95e8\u6237\u767b\u5f55",
+    "tunnel_up": "\u96a7\u9053\u5df2\u8fde\u63a5",
+    "tunnel_down": "\u96a7\u9053\u5df2\u5173\u95ed",
+    "browser_on": "\u6d4f\u89c8\u5668\u4ee3\u7406\u5df2\u542f\u7528",
+    "browser_off": "\u6d4f\u89c8\u5668\u4ee3\u7406\u5df2\u7981\u7528",
+    "not_in_range": "\u4e0d\u5728\u7f51\u7edc\u8303\u56f4\u5185"
+  },
+  "action": {
+    "login": "\u767b\u5f55",
+    "logout": "\u6ce8\u9500",
+    "start": "\u542f\u52a8",
+    "stop": "\u505c\u6b62",
+    "enable": "\u542f\u7528",
+    "disable": "\u7981\u7528"
+  },
+  "settings": {
+    "title": "\u8bbe\u7f6e",
+    "role": "\u7528\u6237\u7c7b\u578b",
+    "student": "\u5b66\u751f",
+    "faculty": "\u6559\u5e08/\u804c\u5458",
+    "username": "\u7528\u6237\u540d",
+    "password": "\u5bc6\u7801",
+    "save": "\u4fdd\u5b58",
+    "cancel": "\u53d6\u6d88",
+    "language": "\u8bed\u8a00",
+    "saved": "\u8bbe\u7f6e\u5df2\u4fdd\u5b58",
+    "credentials_required": "\u8bf7\u8f93\u5165\u7528\u6237\u540d\u548c\u5bc6\u7801"
+  },
+  "menu": {
+    "preferences": "\u504f\u597d\u8bbe\u7f6e...",
+    "quit": "\u9000\u51fa",
+    "language": "\u8bed\u8a00"
+  }
+}

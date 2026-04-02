@@ -1,0 +1,48 @@
+{
+  "app_name": "WKU 로그인",
+  "campus_login": "캠퍼스 로그인",
+  "proxy_tunnel": "프록시 터널",
+  "browser_proxy": "브라우저 프록시",
+  "auto_login": "자동 연결",
+  "status": {
+    "connected": "연결됨",
+    "disconnected": "연결 안됨",
+    "wifi_off": "Wi-Fi 꺼짐",
+    "no_network": "네트워크 없음",
+    "off_campus": "캠퍼스 밖",
+    "on_campus": "캠퍼스",
+    "authenticated": "인증 완료",
+    "portal_required": "포털 로그인 필요",
+    "tunnel_up": "터널 연결됨",
+    "tunnel_down": "터널 꺼짐",
+    "browser_on": "브라우저 프록시 활성",
+    "browser_off": "브라우저 프록시 비활성",
+    "not_in_range": "네트워크 범위 밖"
+  },
+  "action": {
+    "login": "로그인",
+    "logout": "로그아웃",
+    "start": "시작",
+    "stop": "중지",
+    "enable": "활성화",
+    "disable": "비활성화"
+  },
+  "settings": {
+    "title": "설정",
+    "role": "사용자 유형",
+    "student": "학생",
+    "faculty": "교수/교직원",
+    "username": "아이디",
+    "password": "비밀번호",
+    "save": "저장",
+    "cancel": "취소",
+    "language": "언어",
+    "saved": "설정이 저장되었습니다",
+    "credentials_required": "아이디와 비밀번호를 입력하세요"
+  },
+  "menu": {
+    "preferences": "환경설정...",
+    "quit": "종료",
+    "language": "언어"
+  }
+}
